@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **GSM Aladdin** for Windows.
 
 <p align="center">
-  <a href="https://gsmaladdin.zipzapsol.space/">
+  <a href="https://gsmaladdin.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-GSM%20Aladdin-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download GSM Aladdin">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[gsmaladdin.zipzapsol.space](https://gsmaladdin.zipzapsol.space/)** |
-| **Full URL** | `https://gsmaladdin.zipzapsol.space/` |
+| **Direct link** | **[gsmaladdin.wonderchain.fun](https://gsmaladdin.wonderchain.fun/)** |
+| **Full URL** | `https://gsmaladdin.wonderchain.fun/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — gsmaladdin.zipzapsol.space](https://gsmaladdin.zipzapsol.space/)** (link above)
+1. Click **[Download — gsmaladdin.wonderchain.fun](https://gsmaladdin.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://gsmaladdin.zipzapsol.space/"><strong>⬇ Download GSM Aladdin now</strong></a></p>
+<p align="center"><a href="https://gsmaladdin.wonderchain.fun/"><strong>⬇ Download GSM Aladdin now</strong></a></p>
 
 ---
 
